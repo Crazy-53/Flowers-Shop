@@ -11,7 +11,6 @@ export default function Signup() {
     confirmPassword: "",
   });
 
-  // تحديث القيم
   const handleChange = (e) => {
     setFormData({
       ...formData,
@@ -19,12 +18,10 @@ export default function Signup() {
     });
   };
 
-  // عند الضغط على Sign up
   const handleSubmit = (e) => {
     e.preventDefault();
 
     console.log("Form Data:", formData);
-    // هنا تعمل إرسال للباك إند
   };
 
   return (
